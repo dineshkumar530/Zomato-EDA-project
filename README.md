@@ -1,4 +1,5 @@
 # Zomato Restaurant Data Analysis
+![Swiggy Dashboard](zomato_dasboard.png)
 
 Exploratory data analysis of 148 restaurant records using Python and Power BI.
 
