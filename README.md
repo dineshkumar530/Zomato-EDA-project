@@ -1,5 +1,5 @@
 # Zomato Restaurant Data Analysis
-![Zomato Dashboard](zomato_dasboard.png)
+![Zomato Dashboard]zZomato_dashboard.png)
 
 Exploratory data analysis of 148 restaurant records using Python and Power BI.
 
